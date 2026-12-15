@@ -1,0 +1,176 @@
+{
+  "shops": [],
+  "products": [],
+  "riders": [
+    {
+      "id": "r1",
+      "name": "Amanpreet Singh",
+      "lat": 30.737,
+      "lng": 76.782,
+      "reliability": 4.9,
+      "capacity": 16,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r2",
+      "name": "Riya Kaur",
+      "lat": 30.729,
+      "lng": 76.789,
+      "reliability": 4.8,
+      "capacity": 16,
+      "activeDeliveries": 1,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r3",
+      "name": "Kabir Sharma",
+      "lat": 30.754,
+      "lng": 76.757,
+      "reliability": 4.7,
+      "capacity": 14,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r4",
+      "name": "Gurkirat Singh",
+      "lat": 30.338,
+      "lng": 76.39,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r5",
+      "name": "Priya Kaur",
+      "lat": 30.347,
+      "lng": 76.391,
+      "reliability": 4.8,
+      "capacity": 14,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r6",
+      "name": "Aman Gill",
+      "lat": 31.631,
+      "lng": 74.873,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r7",
+      "name": "Mehak Kaur",
+      "lat": 31.64,
+      "lng": 74.88,
+      "reliability": 4.8,
+      "capacity": 14,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r8",
+      "name": "Harman Singh",
+      "lat": 30.9,
+      "lng": 75.855,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r9",
+      "name": "Sana Gupta",
+      "lat": 30.909,
+      "lng": 75.86,
+      "reliability": 4.7,
+      "capacity": 15,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r10",
+      "name": "Karan Mehta",
+      "lat": 31.326,
+      "lng": 75.577,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r11",
+      "name": "Simran Kaur",
+      "lat": 31.318,
+      "lng": 75.581,
+      "reliability": 4.8,
+      "capacity": 16,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r12",
+      "name": "Jaspreet Singh",
+      "lat": 30.478,
+      "lng": 76.59,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r13",
+      "name": "Ravi Kumar",
+      "lat": 30.484,
+      "lng": 76.598,
+      "reliability": 4.8,
+      "capacity": 16,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r14",
+      "name": "Aditi Singh",
+      "lat": 28.631,
+      "lng": 77.217,
+      "reliability": 4.9,
+      "capacity": 18,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    },
+    {
+      "id": "r15",
+      "name": "Mohit Kumar",
+      "lat": 28.64,
+      "lng": 77.221,
+      "reliability": 4.8,
+      "capacity": 16,
+      "activeDeliveries": 0,
+      "available": true,
+      "vehicle": "Scooter"
+    }
+  ],
+  "orders": [],
+  "invoices": [],
+  "stockMovements": [],
+  "productDrafts": [],
+  "productAliases": []
+}

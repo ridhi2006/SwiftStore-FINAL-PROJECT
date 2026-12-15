@@ -1,0 +1,239 @@
+/* =========================================
+   SWIFTSTORE LIVE TRACKING
+========================================= */
+
+.live-delivery-map,
+.delivery-pin-picker {
+  overflow: hidden;
+  border: 1px solid #dcebe2;
+  border-radius: 20px;
+  background: #ffffff;
+  margin: 20px 0;
+  box-shadow: 0 10px 30px #123e2010;
+  animation: tracking-enter 0.4s ease-out;
+}
+
+.delivery-pin-picker {
+  padding: 14px;
+}
+
+.delivery-map {
+  height: 420px;
+  width: 100%;
+  z-index: 1;
+}
+
+.checkout-pin-map {
+  height: 280px;
+  width: 100%;
+  z-index: 1;
+  border-radius: 12px;
+  margin: 12px 0;
+}
+
+
+/* ETA HERO */
+
+.tracking-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 22px;
+  background: #103e2d;
+  color: white;
+}
+
+.tracking-hero h2 {
+  color: white;
+  margin: 6px 0;
+}
+
+.tracking-hero small,
+.tracking-hero p {
+  color: #c4e9d4;
+}
+
+.tracking-scooter {
+  font-size: 46px;
+  animation: rider-bounce 1.3s ease-in-out infinite;
+}
+
+
+/* LIVE GPS STATUS */
+
+.map-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  color: #14532d;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+
+.map-status button {
+  margin-left: auto;
+}
+
+.live-dot,
+.offline-dot {
+  height: 10px;
+  width: 10px;
+  display: inline-block;
+  border-radius: 50%;
+  flex: none;
+}
+
+.live-dot {
+  background: #22c55e;
+  animation: live-pulse 1.8s infinite;
+}
+
+.offline-dot {
+  background: #9ca3af;
+}
+
+
+/* CUSTOM MAP MARKERS */
+
+.swift-map-icon {
+  background: transparent;
+  border: none;
+}
+
+.map-pin {
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 50%;
+  font-size: 24px;
+  border: 2px solid #22c55e;
+  box-shadow: 0 4px 14px #0002;
+}
+
+.home-pin {
+  background: #dcfce7;
+}
+
+.rider-pin {
+  animation: rider-bounce 1.3s ease-in-out infinite;
+}
+
+
+/* GPS CONTROL */
+
+.gps-control,
+.tracking-map-footer {
+  padding: 16px;
+  background: #ecfdf5;
+  border-radius: 12px;
+}
+
+.gps-control {
+  margin: 20px 0;
+}
+
+.tracking-map-footer a {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+
+/* ANIMATED ORDER TIMELINE */
+
+.tracking-current .step-icon {
+  animation: live-pulse 1.8s infinite;
+}
+
+.tracking-current {
+  transition: background 0.25s;
+  background: #ecfdf5;
+}
+
+.order-actions {
+  flex-wrap: wrap;
+}
+
+
+/* ANIMATIONS */
+
+@keyframes rider-bounce {
+
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-3px);
+  }
+
+}
+
+@keyframes live-pulse {
+
+  0% {
+    box-shadow: 0 0 0 0 #22c55e66;
+  }
+
+  100% {
+    box-shadow: 0 0 0 12px transparent;
+  }
+
+}
+
+@keyframes tracking-enter {
+
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  .delivery-map {
+    height: 320px;
+  }
+
+  .tracking-hero {
+    padding: 16px;
+  }
+
+  .tracking-scooter {
+    font-size: 36px;
+  }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .live-delivery-map,
+  .delivery-pin-picker,
+  .rider-pin,
+  .tracking-scooter,
+  .live-dot,
+  .tracking-current .step-icon {
+    animation: none;
+  }
+
+  .tracking-current {
+    transition: none;
+  }
+
+}

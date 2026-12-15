@@ -1,0 +1,33 @@
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Private environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Logs and temporary files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Build and editor files
+dist/
+build/
+coverage/
+.vscode/
+.idea/
+
+# Private credential files
+*.pem
+*.key
+credentials.json
+service-account.json
+
+backend/runtime/

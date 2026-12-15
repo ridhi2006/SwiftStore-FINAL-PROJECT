@@ -1,0 +1,47 @@
+.ss-subnav {
+  display:flex;align-items:center;gap:25px;
+  padding-top:12px;padding-bottom:12px;
+  flex-wrap:wrap;font-size:12px;
+  font-weight:700;color:#42634d
+}
+.ss-subnav a:hover {color:#18ae5b}
+.ss-filter {
+  min-width:220px;min-height:44px;
+  border:1px solid #dce9e0;
+  background:#f8fcf9;border-radius:12px;
+  padding:9px 13px;font-size:12px;color:#284532
+}
+.ss-shop-card[hidden],
+.ss-product[hidden],
+.location-options button[hidden] {display:none!important}
+.dashboard-metrics {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:15px;margin:25px 0
+}
+.metric-card {
+  border-radius:18px;background:#f4fbf6;
+  border:1px solid #d9eee0;padding:24px
+}
+.metric-card small {font-size:12px;color:#6b8a75}
+.metric-card h2 {font-size:26px;margin:10px 0 0}
+.order-list {display:grid;gap:15px}
+.owner-order-card {padding:22px;margin:0}
+.order-top,.order-actions {
+  display:flex;justify-content:space-between;
+  align-items:center;gap:12px;flex-wrap:wrap
+}
+.order-items {display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.order-product-chip {
+  background:#f0f9f2;border-radius:30px;
+  padding:7px 12px;font-size:11px
+}
+.ss-subnav~main {min-height:65vh}
+.tracking-side {padding:22px}
+@media(max-width:700px) {
+  .ss-subnav {gap:14px;font-size:10px}
+  .dashboard-metrics {grid-template-columns:1fr}
+  .ss-filter {min-width:100%;width:100%}
+  .hero-photo-card {height:280px}
+  .order-top {align-items:flex-start}
+}

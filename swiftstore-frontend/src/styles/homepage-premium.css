@@ -1,0 +1,1431 @@
+/* ==========================================
+   SWIFTSTORE — PREMIUM HOMEPAGE V3
+   Homepage-specific styles only
+   ========================================== */
+
+.ss-motion-home {
+    --home-green: #176b43;
+    --home-dark: #142e23;
+    --home-muted: #69776e;
+    --home-border: #e0e8df;
+    --home-accent: #d9edac;
+
+    background: #f7f9f5;
+    color: var(--home-dark);
+    padding: 24px 0 64px;
+    font-family: inherit;
+    min-height: 80vh;
+}
+
+.ss-motion-home *,
+.ss-motion-home *::before,
+.ss-motion-home *::after {
+    box-sizing: border-box;
+}
+
+.ss-motion-home .ss-home-shell {
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-inline: 32px;
+}
+
+/* ==========================================
+   TOP LOCATION BAR
+   ========================================== */
+
+.ss-motion-home .ss-motion-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    color: var(--home-green);
+}
+
+.ss-motion-home .ss-motion-topline > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.ss-motion-home .ss-motion-dot {
+    width: 8px;
+    height: 8px;
+    background: #22a665;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px #22a66518;
+    animation: ssPulse 2.5s infinite;
+}
+
+.ss-motion-home .ss-motion-location {
+    font-size: 12px;
+    letter-spacing: 0;
+}
+
+.ss-motion-home .ss-home-location-link {
+    appearance: none;
+    border: 0;
+    background: transparent;
+    color: var(--home-green);
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.ss-motion-home .ss-home-location-link:hover {
+    background: #e4efe2;
+}
+
+/* ==========================================
+   WELCOME SECTION
+   ========================================== */
+
+.ss-motion-home .ss-home-welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 22px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    border: 1px solid var(--home-border);
+    border-radius: 14px;
+}
+
+.ss-motion-home .ss-home-welcome h2 {
+    margin: 5px 0 0;
+    font-size: 24px;
+    font-weight: 750;
+}
+
+.ss-motion-home .ss-home-welcome a {
+    color: var(--home-green);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* ==========================================
+   HERO SECTION — PROPER SPLIT LAYOUT
+   ========================================== */
+
+.ss-motion-home .ss-home-hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    position: relative;
+    isolation: isolate;
+
+    width: 100%;
+    min-height: 540px;
+
+    background: #153d2a;
+    border: none;
+    border-radius: 24px;
+    overflow: hidden;
+    padding: 0;
+    gap: 0;
+}
+
+.ss-motion-home .ss-home-copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+    padding: clamp(32px, 4.5vw, 70px);
+
+    background:
+        radial-gradient(
+            ellipse at 0% 100%,
+            #286044 0%,
+            transparent 65%
+        ),
+        #153d2a;
+}
+
+.ss-motion-home .ss-home-pill {
+    display: inline-flex;
+    align-items: center;
+    width: fit-content;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 1.6;
+
+    color: #d9edac;
+    background: #ffffff0c;
+    border: 1px solid #ffffff25;
+    border-radius: 30px;
+
+    padding: 9px 13px;
+    margin-bottom: 24px;
+
+    animation: ssFadeUp 0.65s both;
+}
+
+/* HERO TYPOGRAPHY */
+
+.ss-motion-home .ss-home-copy h1 {
+    font-family: inherit;
+    font-size: clamp(40px, 4.8vw, 76px);
+    font-weight: 800;
+    line-height: 1.06;
+    letter-spacing: -0.06em;
+
+    color: #ffffff;
+    margin: 0 0 24px;
+}
+
+.ss-motion-home .ss-home-copy h1 > span,
+.ss-motion-home .ss-home-copy h1 > em {
+    display: block;
+    color: inherit;
+}
+
+.ss-motion-home .ss-home-copy h1 > span:nth-child(1) {
+    animation: ssFadeUp 0.7s 0.1s both;
+}
+
+.ss-motion-home .ss-home-copy h1 > span:nth-child(2) {
+    animation: ssFadeUp 0.7s 0.2s both;
+}
+
+.ss-motion-home .ss-home-copy h1 > em {
+    color: #d9edac;
+    font-weight: 800;
+    font-style: normal;
+    animation: ssFadeUp 0.7s 0.3s both;
+}
+
+.ss-motion-home .ss-home-copy p {
+    max-width: 420px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #c9d9ce;
+    margin: 0 0 28px;
+
+    animation: ssFadeUp 0.7s 0.4s both;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.ss-motion-home .ss-home-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    animation: ssFadeUp 0.7s 0.5s both;
+}
+
+.ss-motion-home .ss-home-btn {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    min-height: 48px;
+    padding: 12px 20px;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    border: 1px solid transparent;
+    border-radius: 10px;
+    cursor: pointer;
+    text-decoration: none;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.ss-motion-home .ss-home-btn-primary {
+    color: #ffffff;
+    background: #176b43;
+}
+
+.ss-motion-home .ss-home-hero .ss-home-btn-primary {
+    background: #d9edac;
+    color: #153d2a;
+}
+
+.ss-motion-home .ss-home-btn-primary:hover {
+    background: #125735;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px #153d2a22;
+}
+
+.ss-motion-home .ss-home-hero .ss-home-btn-primary:hover {
+    background: #e8f6cc;
+}
+
+.ss-motion-home .ss-home-btn-secondary {
+    color: #ffffff;
+    background: #ffffff08;
+    border-color: #ffffff40;
+}
+
+.ss-motion-home .ss-home-btn-secondary:hover {
+    background: #ffffff18;
+    border-color: #ffffff80;
+    transform: translateY(-3px);
+}
+
+.ss-motion-home .ss-home-btn svg {
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.ss-motion-home .ss-home-btn:hover svg {
+    transform: translateX(4px);
+}
+
+.ss-motion-home .ss-home-btn:active {
+    transform: scale(0.97);
+}
+
+/* ==========================================
+   QUICK PRODUCT SEARCH
+   ========================================== */
+
+.ss-motion-home .ss-motion-quick {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 28px;
+
+    animation: ssFadeUp 0.7s 0.6s both;
+}
+
+.ss-motion-home .ss-motion-quick > span {
+    color: #bed0c1;
+    font-size: 12px;
+    margin-right: 4px;
+}
+
+.ss-motion-home .ss-motion-quick button {
+    appearance: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    min-height: 34px;
+    padding: 7px 12px;
+    background: transparent;
+    color: #ffffff;
+
+    border: 1px solid #ffffff30;
+    border-radius: 30px;
+
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.ss-motion-home .ss-motion-quick button:hover {
+    background: #d9edac;
+    color: #153d2a;
+    border-color: #d9edac;
+    transform: translateY(-2px);
+}
+
+/* ==========================================
+   HERO IMAGE
+   ========================================== */
+
+.ss-motion-home .ss-home-visual {
+    display: block;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 540px;
+    padding: 0;
+
+    background: #567760;
+}
+
+.ss-motion-home .ss-motion-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center;
+
+    transform:
+        translate3d(
+            var(--ss-mx, 0px),
+            var(--ss-my, 0px),
+            0
+        )
+        scale(1.06);
+
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    animation: ssImageReveal 1s ease both;
+}
+
+.ss-motion-home .ss-motion-image-fallback {
+    position: absolute;
+    inset: 0;
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #547a5a,
+        #a4bf89
+    );
+
+    color: #ffffff80;
+}
+
+.ss-motion-home .ss-motion-image-fallback svg {
+    width: 100px;
+    height: 100px;
+}
+
+.ss-motion-home .ss-motion-photo-shade {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    background: linear-gradient(
+        180deg,
+        #102c1e55,
+        transparent 35%,
+        transparent 65%,
+        #102c1e66
+    );
+
+    pointer-events: none;
+}
+
+.ss-motion-home .ss-motion-photo-index {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    z-index: 3;
+
+    padding: 9px 13px;
+    border: 1px solid #ffffff30;
+    border-radius: 30px;
+
+    background: #142e2370;
+    backdrop-filter: blur(10px);
+
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.ss-motion-home .ss-motion-image-caption {
+    position: absolute;
+    bottom: 26px;
+    left: 24px;
+    z-index: 3;
+
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 700;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+.ss-motion-home .ss-motion-image-caption svg {
+    display: block;
+    width: 75px;
+    height: 30px;
+    margin-top: 6px;
+    color: #d9edac;
+}
+
+.ss-motion-home .ss-motion-image-caption path {
+    stroke-dasharray: 150;
+    stroke-dashoffset: 0;
+    animation: ssDrawPath 1.8s 0.5s both;
+}
+
+/* ==========================================
+   LOCAL MARKET FLOATING CARD
+   ========================================== */
+
+.ss-motion-home .ss-motion-market-card {
+    position: absolute;
+    right: 26px;
+    bottom: 26px;
+    z-index: 4;
+
+    width: min(270px, calc(100% - 52px));
+    padding: 21px;
+
+    color: var(--home-dark);
+    background: #fffffff5;
+
+    border: 1px solid #ffffff90;
+    border-radius: 18px;
+    backdrop-filter: blur(18px);
+
+    box-shadow: 0 16px 40px #00000025;
+
+    animation: ssFadeUp 0.8s 0.5s both;
+}
+
+.ss-motion-home .ss-motion-market-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--home-green);
+}
+
+.ss-motion-home .ss-motion-market-count {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 16px 0;
+}
+
+.ss-motion-home .ss-motion-market-count strong {
+    font-size: 52px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -3px;
+}
+
+.ss-motion-home .ss-motion-market-count span {
+    color: var(--home-muted);
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.ss-motion-home .ss-motion-nearest {
+    appearance: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    width: 100%;
+    padding: 15px 0 0;
+
+    background: transparent;
+    border: 0;
+    border-top: 1px solid var(--home-border);
+
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--home-green);
+    text-align: left;
+    cursor: pointer;
+}
+
+.ss-motion-home .ss-motion-nearest > span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    min-width: 0;
+}
+
+.ss-motion-home .ss-motion-nearest b {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.ss-motion-home .ss-motion-nearest small {
+    color: var(--home-muted);
+    font-size: 10px;
+}
+
+.ss-motion-home .ss-motion-nearest svg {
+    flex-shrink: 0;
+    transition: transform 0.25s;
+}
+
+.ss-motion-home .ss-motion-nearest:hover svg {
+    transform: translateX(5px);
+}
+
+/* ==========================================
+   BENEFITS — FOUR HORIZONTAL CARDS
+   ========================================== */
+
+.ss-motion-home .ss-home-benefits {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+
+    width: 100%;
+    gap: 14px;
+    padding: 0;
+    margin: 24px 0 58px;
+
+    background: transparent;
+    border: none;
+}
+
+.ss-motion-home .ss-home-benefit {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-width: 0;
+    min-height: 92px;
+    padding: 18px 14px;
+
+    background: #ffffff;
+    border: 1px solid var(--home-border);
+    border-radius: 14px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.ss-motion-home .ss-home-benefit:hover {
+    transform: translateY(-4px);
+    border-color: #a5c7a7;
+    box-shadow: 0 8px 22px #163c2510;
+}
+
+.ss-motion-home .ss-home-benefit > span {
+    display: grid;
+    place-items: center;
+
+    flex: 0 0 44px;
+    height: 44px;
+    border-radius: 12px;
+
+    background: #e8f2e6;
+    color: var(--home-green);
+}
+
+.ss-motion-home .ss-home-benefit strong {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.ss-motion-home .ss-home-benefit small {
+    display: block;
+    margin-top: 4px;
+    color: var(--home-muted);
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.ss-motion-home .ss-home-benefit .ss-motion-benefit-index {
+    display: none;
+}
+
+/* ==========================================
+   SECTION HEADINGS
+   ========================================== */
+
+.ss-motion-home .ss-home-discovery {
+    scroll-margin-top: 150px;
+}
+
+.ss-motion-home .ss-home-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    margin-bottom: 24px;
+}
+
+.ss-motion-home .ss-home-kicker {
+    display: inline-block;
+    color: var(--home-green);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.ss-motion-home .ss-home-section-heading h2,
+.ss-motion-home .ss-motion-signoff h2 {
+    color: var(--home-dark);
+    font-family: inherit;
+    font-size: clamp(28px, 3.2vw, 44px);
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    line-height: 1.2;
+    margin: 10px 0 0;
+}
+
+.ss-motion-home .ss-home-section-heading p {
+    color: var(--home-muted);
+    font-size: 14px;
+    margin: 9px 0 0;
+}
+
+.ss-motion-home .ss-home-hint {
+    color: var(--home-muted);
+    font-size: 13px;
+}
+
+/* ==========================================
+   CATEGORY CARDS
+   ========================================== */
+
+.ss-motion-home .ss-home-categories {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+
+    width: 100%;
+    gap: 16px;
+    margin-bottom: 60px;
+}
+
+.ss-motion-home .ss-home-category {
+    appearance: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: stretch;
+
+    position: relative;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 165px;
+    padding: 18px;
+    gap: 15px;
+
+    border: 1px solid #dce5d8;
+    border-radius: 16px;
+
+    background: #e8f0e3;
+    color: var(--home-dark);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    overflow: hidden;
+
+    transition:
+        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+        background 0.25s,
+        border-color 0.25s,
+        box-shadow 0.25s;
+}
+
+.ss-motion-home .ss-home-category:nth-child(2) {
+    background: #f4ecda;
+}
+
+.ss-motion-home .ss-home-category:nth-child(3) {
+    background: #e3efdc;
+}
+
+.ss-motion-home .ss-home-category:nth-child(4) {
+    background: #e4edf3;
+}
+
+.ss-motion-home .ss-home-category:nth-child(5) {
+    background: #ece8f4;
+}
+
+.ss-motion-home .ss-home-category:nth-child(6) {
+    background: #f6e8dc;
+}
+
+.ss-motion-home .ss-motion-category-number {
+    text-align: left;
+    font-size: 11px;
+    font-weight: 700;
+    color: #637669;
+}
+
+.ss-motion-home .ss-home-category-icon {
+    display: grid;
+    place-items: center;
+
+    width: 100%;
+    height: 66px;
+    background: transparent;
+    color: var(--home-green);
+
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ss-motion-home .ss-home-category-icon svg {
+    width: 48px;
+    height: 48px;
+}
+
+.ss-motion-home .ss-motion-category-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5px;
+
+    font-size: 14px;
+    text-align: left;
+    font-weight: 700;
+}
+
+.ss-motion-home .ss-motion-category-label svg {
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.ss-motion-home .ss-home-category:hover {
+    transform: translateY(-7px);
+    border-color: #9abf9a;
+    box-shadow: 0 12px 25px #153d2a12;
+}
+
+.ss-motion-home .ss-home-category:hover .ss-home-category-icon {
+    transform: translateY(-4px) rotate(-8deg) scale(1.12);
+}
+
+.ss-motion-home .ss-home-category:hover .ss-motion-category-label svg {
+    transform: translateX(4px);
+}
+
+.ss-motion-home .ss-home-category.selected {
+    color: #ffffff;
+    background: #176b43;
+    border-color: #176b43;
+    box-shadow: 0 8px 20px #176b4325;
+}
+
+.ss-motion-home .ss-home-category.selected .ss-home-category-icon,
+.ss-motion-home .ss-home-category.selected .ss-motion-category-number {
+    color: #d9edac;
+}
+
+.ss-motion-home .ss-home-category:active {
+    transform: scale(0.97);
+}
+
+/* ==========================================
+   SEARCH FIELD
+   ========================================== */
+
+.ss-motion-home .ss-home-search {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: min(100%, 350px);
+    min-height: 50px;
+    padding: 0 16px;
+
+    background: #ffffff;
+    border: 1px solid #d9e3d7;
+    border-radius: 12px;
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.ss-motion-home .ss-home-search > svg {
+    color: var(--home-green);
+    flex-shrink: 0;
+}
+
+.ss-motion-home .ss-home-search input {
+    width: 100%;
+    min-width: 0;
+    flex: 1;
+
+    min-height: 48px;
+    padding: 10px 0;
+
+    font-size: 14px;
+    color: var(--home-dark);
+
+    background: transparent;
+    border: none !important;
+    outline: none;
+    box-shadow: none !important;
+}
+
+.ss-motion-home .ss-home-search:focus-within {
+    border-color: #176b43;
+    box-shadow: 0 0 0 4px #176b4310;
+}
+
+/* ==========================================
+   SHOP RESULTS BAR
+   ========================================== */
+
+.ss-motion-home .ss-home-results {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    padding: 16px 0;
+    margin-bottom: 8px;
+
+    border-top: 1px solid var(--home-border);
+    color: var(--home-muted);
+    font-size: 13px;
+}
+
+.ss-motion-home .ss-home-results b {
+    color: var(--home-dark);
+    font-size: 14px;
+}
+
+.ss-motion-home .ss-home-results > span {
+    margin-left: auto;
+}
+
+.ss-motion-home .ss-motion-clear {
+    appearance: none;
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 6px;
+
+    background: transparent;
+    color: var(--home-green);
+
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.ss-motion-home .ss-motion-clear:hover {
+    background: #e3efe0;
+}
+
+/* ==========================================
+   STORE CARDS
+   ========================================== */
+
+.ss-motion-home .ss-home-store-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 24px;
+    width: 100%;
+}
+
+.ss-motion-home .ss-home-store-grid .store-card {
+    min-width: 0;
+    background: #ffffff;
+
+    border: 1px solid var(--home-border);
+    border-radius: 18px;
+    overflow: hidden;
+
+    box-shadow: 0 4px 16px #163c2508;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.ss-motion-home .ss-home-store-grid .store-card:hover {
+    transform: translateY(-6px);
+    border-color: #b4cdb4;
+    box-shadow: 0 16px 35px #163c2514;
+}
+
+.ss-motion-home .ss-home-store-grid .store-visual {
+    height: 220px;
+    min-height: 0;
+    overflow: hidden;
+}
+
+.ss-motion-home .ss-home-store-grid .store-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ss-motion-home .ss-home-store-grid .store-card:hover img {
+    transform: scale(1.07);
+}
+
+.ss-motion-home .ss-home-store-grid .store-card-content {
+    padding: 20px;
+}
+
+.ss-motion-home .ss-home-store-grid .store-card h3 {
+    font-size: 20px;
+    font-weight: 750;
+    line-height: 1.4;
+    margin: 10px 0;
+    overflow-wrap: anywhere;
+}
+
+.ss-motion-home .ss-home-store-grid .store-address {
+    color: var(--home-muted);
+    font-size: 13px;
+}
+
+.ss-motion-home .ss-home-store-grid .store-bottom {
+    padding: 15px 0;
+    font-size: 12px;
+    border-top: 1px solid #edf0eb;
+}
+
+.ss-motion-home .ss-home-store-grid .text-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 15px;
+
+    background: #eaf3e7;
+    color: var(--home-green);
+
+    border: 1px solid #d7e8d3;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition:
+        color 0.25s ease,
+        background 0.25s ease;
+}
+
+.ss-motion-home .ss-home-store-grid .text-link:hover {
+    background: #176b43;
+    color: #ffffff;
+}
+
+/* IMPORTANT:
+   Preserve existing shop search/filter functionality.
+*/
+
+.ss-motion-home .ss-shop-card[hidden] {
+    display: none !important;
+}
+
+/* ==========================================
+   EMPTY STATES
+   ========================================== */
+
+.ss-motion-home .ss-home-empty,
+.ss-motion-home .ss-home-no-results {
+    grid-column: 1 / -1;
+
+    width: 100%;
+    padding: 55px 24px;
+
+    background: #ffffff;
+    border: 1px dashed #c2d5bf;
+    border-radius: 20px;
+
+    text-align: center;
+}
+
+.ss-motion-home .ss-home-empty > span {
+    display: inline-grid;
+    place-items: center;
+
+    width: 85px;
+    height: 85px;
+    border-radius: 24px;
+
+    background: #eaf3e7;
+    color: var(--home-green);
+    margin-bottom: 22px;
+}
+
+.ss-motion-home .ss-home-empty h3,
+.ss-motion-home .ss-home-no-results h3 {
+    font-size: 22px;
+    color: var(--home-dark);
+    font-weight: 750;
+    margin: 0 0 10px;
+}
+
+.ss-motion-home .ss-home-empty p,
+.ss-motion-home .ss-home-no-results p {
+    max-width: 420px;
+    margin: 0 auto 24px;
+    color: var(--home-muted);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.ss-motion-home .ss-home-no-results {
+    display: none;
+}
+
+@supports selector(:has(*)) {
+    .ss-motion-home .ss-home-store-grid:has(.ss-shop-card):not(:has(.ss-shop-card:not([hidden]))) > .ss-home-no-results {
+        display: block;
+    }
+}
+
+/* ==========================================
+   BOTTOM HOMEPAGE SECTION
+   ========================================== */
+
+.ss-motion-home .ss-motion-signoff {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+
+    padding: 36px;
+    margin-top: 48px;
+
+    background: #e9f1e4;
+    border: 1px solid #dce7d7;
+    border-radius: 20px;
+}
+
+.ss-motion-home .ss-motion-signoff h2 {
+    font-size: clamp(25px, 3vw, 36px);
+}
+
+.ss-motion-home .ss-motion-signoff p {
+    font-size: 14px;
+    color: var(--home-muted);
+    margin: 10px 0 0;
+}
+
+/* ==========================================
+   ACCESSIBILITY
+   ========================================== */
+
+.ss-motion-home button:focus-visible,
+.ss-motion-home a:focus-visible {
+    outline: 3px solid #65a972;
+    outline-offset: 4px;
+}
+
+.ss-motion-home .ss-home-hero button:focus-visible {
+    outline-color: #d9edac;
+}
+
+/* ==========================================
+   ANIMATIONS
+   ========================================== */
+
+@keyframes ssFadeUp {
+    from {
+        opacity: 0;
+        translate: 0 20px;
+    }
+
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@keyframes ssImageReveal {
+    from {
+        opacity: 0.3;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ssPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 4px #22a66518;
+    }
+
+    50% {
+        box-shadow: 0 0 0 8px #22a66508;
+    }
+}
+
+@keyframes ssDrawPath {
+    from {
+        stroke-dashoffset: 150;
+    }
+
+    to {
+        stroke-dashoffset: 0;
+    }
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 1100px) {
+    .ss-motion-home .ss-home-shell {
+        padding-inline: 24px;
+    }
+
+    .ss-motion-home .ss-home-copy {
+        padding: 35px 30px;
+    }
+
+    .ss-motion-home .ss-home-copy h1 {
+        font-size: clamp(38px, 5vw, 62px);
+    }
+
+    .ss-motion-home .ss-home-benefits {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ss-motion-home .ss-home-category {
+        min-height: 140px;
+        padding: 13px;
+    }
+
+    .ss-motion-home .ss-motion-category-label {
+        font-size: 12px;
+    }
+
+    .ss-motion-home .ss-home-store-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ss-motion-home .ss-motion-image-caption {
+        display: none;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+   ========================================== */
+
+@media (max-width: 768px) {
+    .ss-motion-home {
+        padding: 16px 0 40px;
+    }
+
+    .ss-motion-home .ss-home-shell {
+        padding-inline: 16px;
+    }
+
+    .ss-motion-home .ss-home-hero {
+        grid-template-columns: minmax(0, 1fr);
+        min-height: 0;
+        border-radius: 18px;
+    }
+
+    .ss-motion-home .ss-home-copy {
+        padding: 36px 26px;
+    }
+
+    .ss-motion-home .ss-home-copy h1 {
+        font-size: clamp(42px, 9vw, 65px);
+    }
+
+    .ss-motion-home .ss-home-copy p {
+        font-size: 14px;
+    }
+
+    .ss-motion-home .ss-home-visual {
+        min-height: 340px;
+    }
+
+    .ss-motion-home .ss-home-benefits {
+        gap: 10px;
+        margin-bottom: 38px;
+    }
+
+    .ss-motion-home .ss-home-benefit {
+        padding: 12px 10px;
+        gap: 8px;
+    }
+
+    .ss-motion-home .ss-home-benefit > span {
+        flex-basis: 35px;
+        height: 35px;
+    }
+
+    .ss-motion-home .ss-home-benefit > span svg {
+        width: 20px;
+        height: 20px;
+    }
+
+    .ss-motion-home .ss-home-benefit strong {
+        font-size: 12px;
+    }
+
+    .ss-motion-home .ss-home-benefit small {
+        font-size: 10px;
+    }
+
+    .ss-motion-home .ss-home-categories {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+        margin-bottom: 40px;
+    }
+
+    .ss-motion-home .ss-home-category {
+        min-height: 125px;
+    }
+
+    .ss-motion-home .ss-home-category-icon svg {
+        width: 36px;
+        height: 36px;
+    }
+
+    .ss-motion-home .ss-home-section-heading {
+        align-items: flex-start;
+    }
+
+    .ss-motion-home .ss-home-search {
+        width: 100%;
+    }
+
+    .ss-motion-home .ss-home-hint {
+        display: none;
+    }
+}
+
+/* ==========================================
+   SMALL MOBILE DEVICES
+   ========================================== */
+
+@media (max-width: 480px) {
+    .ss-motion-home .ss-home-shell {
+        padding-inline: 12px;
+    }
+
+    .ss-motion-home .ss-home-copy {
+        padding: 28px 20px;
+    }
+
+    .ss-motion-home .ss-home-copy h1 {
+        font-size: 43px;
+    }
+
+    .ss-motion-home .ss-home-pill {
+        font-size: 9px;
+        letter-spacing: 0.6px;
+    }
+
+    .ss-motion-home .ss-home-actions {
+        gap: 9px;
+    }
+
+    .ss-motion-home .ss-home-btn {
+        font-size: 11px;
+        padding: 12px;
+    }
+
+    .ss-motion-home .ss-home-visual {
+        min-height: 300px;
+    }
+
+    .ss-motion-home .ss-motion-market-card {
+        width: min(240px, calc(100% - 30px));
+        right: 15px;
+        bottom: 15px;
+        padding: 16px;
+    }
+
+    .ss-motion-home .ss-motion-market-count strong {
+        font-size: 42px;
+    }
+
+    .ss-motion-home .ss-home-category {
+        min-height: 115px;
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .ss-motion-home .ss-home-category-icon {
+        height: 40px;
+    }
+
+    .ss-motion-home .ss-motion-category-label {
+        font-size: 11px;
+    }
+
+    .ss-motion-home .ss-motion-category-label svg {
+        width: 13px;
+    }
+
+    .ss-motion-home .ss-home-store-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .ss-motion-home .ss-home-results > span {
+        display: none;
+    }
+
+    .ss-motion-home .ss-motion-signoff {
+        padding: 24px;
+    }
+}
+
+/* ==========================================
+   REDUCED MOTION SUPPORT
+   ========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .ss-motion-home *,
+    .ss-motion-home *::before,
+    .ss-motion-home *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .ss-motion-home .ss-motion-hero-image,
+    .ss-motion-home .ss-home-category:hover,
+    .ss-motion-home .ss-home-category:hover svg,
+    .ss-motion-home .ss-home-benefit:hover,
+    .ss-motion-home .store-card:hover,
+    .ss-motion-home .store-card:hover img,
+    .ss-motion-home button:hover {
+        transform: none !important;
+    }
+}.ss-login-card{position:relative;width:min(430px,94vw);padding:42px 32px;background:#fffaf3;color:#26251e;border-radius:24px;box-shadow:0 24px 80px #25190633}
+.ss-login-card form,.ss-login-card label{display:grid;gap:.55rem}
+.ss-login-card form{gap:1rem}
+.ss-login-card input,.ss-login-card button[type=submit]{padding:12px;border-radius:9px;border:1px solid #bbb5aa;font:inherit}
+.ss-login-card button[type=submit]{background:#963b08;color:white;border:0;font-weight:700}
+.ss-login-card form button[type=button]{background:transparent;border:0;text-decoration:underline;color:#663411}
+.ss-wordmark{color:#963b08}
